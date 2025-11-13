@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manifold Visualizer</title>
+    <link rel="stylesheet" href="/styles/main.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Left Panel: Manifold Selection & Parameters -->
+        <div id="left-panel" class="panel">
+            <h2>Manifold Visualizer</h2>
+
+            <div id="manifold-selector">
+                <label for="manifold-select">Manifold:</label>
+                <select id="manifold-select"></select>
+                <p id="manifold-description"></p>
+            </div>
+
+            <div id="interaction-mode">
+                <h3>Interaction Mode</h3>
+                <label>
+                    <input type="radio" name="mode" value="parametric" checked>
+                    Parametric (solve parameters)
+                </label>
+                <label>
+                    <input type="radio" name="mode" value="freeform">
+                    Free-form (sculpt geometry)
+                </label>
+            </div>
+
+            <div id="parameters-container">
+                <h3>Parameters</h3>
+                <div id="parameters-list"></div>
+            </div>
+
+            <div id="resolution-container">
+                <h3>Resolution</h3>
+                <div id="resolution-controls"></div>
+            </div>
+
+            <div id="controls">
+                <label>
+                    <input type="checkbox" id="auto-update" checked>
+                    Auto Update
+                </label>
+                <button id="morph-btn">Morph</button>
+                <button id="reset-btn">Reset Geometry</button>
+            </div>
+        </div>
+
+        <!-- Center: 3D Viewport -->
+        <div id="viewport-container">
+            <canvas id="canvas"></canvas>
+        </div>
+
+        <!-- Right Panel: Anchor Details -->
+        <div id="right-panel" class="panel">
+            <h2>Anchor Details</h2>
+            <div id="anchor-details">
+                <p>Select an anchor point to view details</p>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
